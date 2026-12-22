@@ -1,0 +1,29 @@
+name: Bug report
+description: Something is wrong or missing.
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened, and what did you expect?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: How can we see it too?
+      placeholder: |
+        1. Open the Network page
+        2. …
+  - type: input
+    id: versions
+    attributes:
+      label: Tare, macOS and Mac
+      placeholder: Tare 1.0.0, macOS 27.0.1, MacBook Pro (M1 Pro)
+    validations:
+      required: true
+  - type: textarea
+    id: compare
+    attributes:
+      label: If a number is wrong, what did another tool say?
+      placeholder: Activity Monitor, powermetrics, nettop…
