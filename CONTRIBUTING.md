@@ -55,7 +55,7 @@ Keep each one to a single change, and add a line to the *Unreleased* section of 
 
 ## Releases
 
-For maintainers: set the version in `Resources/Tare-Info.plist` and the changelog, commit, and run `make dmg` on that commit. Open the image and try the app, then publish it with the same version:
+For maintainers: set the version in `Resources/Tare-Info.plist` and the changelog, commit, and run `make dmg` on that commit. Open the image and try the app, then publish it with the same version. The notes include the checksum that `shasum -a 256 build/Tare.dmg` prints:
 
 ```bash
 gh release create v1.0.0 build/Tare.dmg --title "Tare 1.0.0" --notes-file notes.md

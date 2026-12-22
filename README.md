@@ -57,9 +57,19 @@ Tare needs a Mac with Apple silicon and macOS 14 or later.
 
 1. Download [**Tare.dmg**](https://github.com/afbolivarg/tare/releases/latest/download/Tare.dmg) and open it.
 2. Drag Tare to Applications, and open it from there.
-3. macOS says that it could not verify Tare. Choose **Done**, then go to **System Settings › Privacy & Security**, scroll down and choose **Open Anyway**.
+3. macOS says that it could not verify Tare. Choose **Done**, not *Move to Trash*.
+4. Go to **System Settings › Privacy & Security**, scroll down to the message about Tare and choose **Open Anyway**. You do this once.
 
-Step 3 is needed once. Tare is not notarized, which means that Apple has not checked it, because that takes a paid developer account. If you would rather not trust a download, build it yourself, with Xcode 26 or later:
+### Why macOS warns you
+
+Apple checks apps whose developers pay for its Developer Program, which costs $99 a year. Tare is free and does not take part, so Apple has not checked it, and macOS says so. The warning does not mean that something was found.
+
+You do not have to take our word for it:
+
+- **Read it.** Everything the app does is in this repository. [SECURITY.md](SECURITY.md) lists what it can touch.
+- **Scan it.** Upload `Tare.dmg` to [VirusTotal](https://www.virustotal.com) or use a scanner you trust.
+- **Compare it.** `shasum -a 256 ~/Downloads/Tare.dmg` should print the checksum shown on the [release page](https://github.com/afbolivarg/tare/releases/latest).
+- **Build it.** An app that you build yourself opens without the warning. It takes a minute and needs Xcode 26 or later:
 
 ```bash
 git clone https://github.com/afbolivarg/tare.git && cd tare && make app
